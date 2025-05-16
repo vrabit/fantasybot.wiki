@@ -1,7 +1,3 @@
-   - Create a [Discord bot](https://discord.com/developers/applications)
-   - Register a [Yahoo Fantasy Sports app](https://developer.yahoo.com/apps/)
-   - Acquire your [Yahoo Fantasy Football League ID](https://football.fantasysports.yahoo.com/)
-
 # Discord API 
 
 ## Set up your Discord bot
