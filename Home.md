@@ -7,6 +7,7 @@
 This is a personal project.
 While it works, it is not fully tested. Yet.
 
+
 ### Prerequisites
    - Create a [Discord bot](https://discord.com/developers/applications)
    - Register a [Yahoo Fantasy Sports app](https://developer.yahoo.com/apps/)
@@ -139,3 +140,10 @@ While it works, it is not fully tested. Yet.
      ```
 
     ⚠️ GUILD_ID is needed for registering slash commands in a development/test server.
+
+### Run the bot
+
+   ```bash
+   python main.py
+
+   ```
