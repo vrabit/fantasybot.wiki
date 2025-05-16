@@ -1,5 +1,3 @@
-# Discord API 
-
 ## Set up your Discord bot
 
 ### Applications: Create a new [Discord bot application](https://discord.com/developers/applications)
