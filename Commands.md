@@ -9,7 +9,7 @@
 
 ---
 
-## ✨ Slash Commands
+## ✨ Fantasy Commands
 | Command             | Description                                          | Input                                                                  |
 | ------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------- |
 | `/week_chump`       | Loser of the specified week                          | `week: int`                                                            |
