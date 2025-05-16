@@ -12,9 +12,9 @@ While it works, it is not fully tested. Yet.
    - Register a [Yahoo Fantasy Sports app](https://developer.yahoo.com/apps/)
    - Acquire your [Yahoo Fantasy Football League ID](https://football.fantasysports.yahoo.com/)
 
-<details markdown="1">
+
    
-<summary>📌⚙️ Setup Instructions</summary>
+# ⚙️ Setup Instructions
 
 ---
 
@@ -95,7 +95,7 @@ While it works, it is not fully tested. Yet.
      
     - OAuth2 Tab: Generate an invite link using the correct OAuth scopes and permissions (e.g., via the Discord Permissions Calculator)
 
-       <details> <summary>📌🔐 Required OAuth2 Scopes / Permissions</summary>
+       🔐 Required OAuth2 Scopes / Permissions
           
          | Action                   | Permission Name                        | Hex Value             |
          | ------------------------ | -------------------------------------- | --------------------- |
@@ -115,8 +115,6 @@ While it works, it is not fully tested. Yet.
          | Use slash commands       | `Use SlashCommands`                    | `0x00000800`          |
          | Create polls             | `Create Polls`                         | `0x2000000000000`     |
 
-
-       </details>
 
     - Set `Integration Type` to Guild Install
    
