@@ -23,4 +23,9 @@
 
 Invite bot using `Generated URL`
 
+---
+
+### Discord Token
+
+![image](https://github.com/user-attachments/assets/26bfd8f4-1725-487b-8d41-d85651a77aef)
 
