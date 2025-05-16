@@ -1,6 +1,6 @@
 # 📚 Wiki Navigation
 
 - [Home](Home)
-- [Setup Guide](Setup)
-- [Discord API](Discord-API)
+- [Setup Guide](Discord-Setup)
+- [Discord API](Yahoo-API)
 
