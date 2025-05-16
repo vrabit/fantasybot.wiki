@@ -1,6 +1,9 @@
 # 📚 Wiki Navigation
 
 - [Setup Guide](Home)
+     - [Config Commands](https://github.com/vrabit/fantasybot/wiki/Commands#-config-commands)
+     - [Fantasy Commands](https://github.com/vrabit/fantasybot/wiki/Commands#-slash-commands)
+     - [Utility Commands](https://github.com/vrabit/fantasybot/wiki/Commands#%EF%B8%8F-utility-commands)
 - [Discord Setup](Discord-Setup)
      - [Applications](https://github.com/vrabit/fantasybot/wiki/Discord-Setup#applications-create-a-new-discord-bot-application)
      - [General Information](https://github.com/vrabit/fantasybot/wiki/Discord-Setup#general-information-name)
