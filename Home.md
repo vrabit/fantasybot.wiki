@@ -39,6 +39,7 @@ While it works, it is not fully tested. Yet.
 
 3. Create a Yahoo Fantasy Sports app
     - Go to the [Yahoo Developer Dashboard](https://developer.yahoo.com/apps/)
+        - [Yahoo Setup Guide](https://github.com/vrabit/fantasybot/wiki/Yahoo-API)
     - Click "Create an App"
     - Set:
         - Application Name: `(any name you want)`
@@ -90,6 +91,8 @@ While it works, it is not fully tested. Yet.
 7. Set up your Discord bot
 
     - Create a new [Discord bot application](https://discord.com/developers/applications)
+
+         - [Discord Bot Setup Guide](https://github.com/vrabit/fantasybot/wiki/Discord-Setup)
 
     - Bot Tab: Enable `Message Content Intent`
      
