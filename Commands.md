@@ -2,10 +2,11 @@
 
 - Setup commands like /set_news and /set_slap_channel let you define specific channels for bot features.
 
-| Command             | Description                                          | Inputs                                                                 |
-|---------------------|------------------------------------------------------|------------------------------------------------------------------------|
-| `/set_news`         | Set the current channel as the news channel          | –                                                                      |
-| `/set_slap_channel` | Set the current channel as the slap channel          | –                                                                      |
+| Command             | Description                                                  | Inputs                                                         |
+|-----------------------------|------------------------------------------------------|----------------------------------------------------------------|
+| `/set_news`                 | Set the current channel as the news channel          | –                                                              |
+| `/set_slap_channel`         | Set the current channel as the slap channel          | –                                                              |
+| `/set_transactions_channel` | Set the current channel as the transactions channel  | –                                                              |
 
 ---
 
