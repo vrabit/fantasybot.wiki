@@ -5,4 +5,4 @@
 
 ## Consumer Key / Consumer Secret
 
-![image](https://github.com/user-attachments/assets/69c62d67-d222-4cec-91cc-3a6e90270c96)
+![image](https://github.com/user-attachments/assets/d04e3469-0f42-47e9-a2b3-f93c8a697427)
