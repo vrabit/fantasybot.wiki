@@ -1,12 +1,22 @@
 ## 🧰 Config Commands
 
-- Setup commands like /set_news and /set_slap_channel let you define specific channels for bot features.
+- Setup commands let you define specific channels for bot features.
 
-| Command             | Description                                                  | Inputs                                                         |
+| Command                     | Description                                          | Inputs                                                         |
 |-----------------------------|------------------------------------------------------|----------------------------------------------------------------|
 | `/set_news`                 | Set the current channel as the news channel          | –                                                              |
 | `/set_slap_channel`         | Set the current channel as the slap channel          | –                                                              |
 | `/set_transactions_channel` | Set the current channel as the transactions channel  | –                                                              |
+
+
+- Use the `/store_player_info` command to fetch and store Yahoo player data (names & IDs) as a JSON file. 
+- Then run `/create_player_csv` to convert the cached data into a CSV. 
+- These must be run in order.
+
+| Command                     | Description                                          | Inputs                                                         |
+|-----------------------------|------------------------------------------------------|----------------------------------------------------------------|
+| `/store_player_info`        | Pull/Store yahoo_name, yahoo_id in dict, in batches  | –                                                              |
+| `/create_player_csv`        | Create player_ids.csv for league from dict           | –                                                              |
 
 ---
 
