@@ -1,7 +1,7 @@
 
 # Welcome to the fantasybot wiki!
 
-![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ---
 This is a personal project.
@@ -17,24 +17,16 @@ While it works, it is not fully tested. Yet.
    
 # ⚙️ Setup Instructions
 
----
-
-1. Clone the repo:
-
-   ```bash
-   git clone https://github.com/vrabit/fantasybot.git
-   
-   ```
-
-
----
-
-2. Install Requirements: 
-
-   ```bash
-   pip install -r requirements.txt
-
-   ```
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/vrabit/fantasybot.git
+    cd fantasybot
+    ```
+2.  **Install dependencies using `uv` (recommended):**
+    ```bash
+    uv sync
+    ```
+    *Note: If `uv` is not available, you can use `pip install -r requirements.txt` after creating a virtual environment.*
 
 ---
 
@@ -141,9 +133,10 @@ While it works, it is not fully tested. Yet.
 
     ⚠️ GUILD_ID is needed for registering slash commands in a development/test server.
 
-### Run the bot
+---
 
-   ```bash
-   python main.py
-
-   ```
+## ▶️ Run the bot:
+```bash
+uv run main.py
+```
+    
