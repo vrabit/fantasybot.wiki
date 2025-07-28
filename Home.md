@@ -4,8 +4,8 @@
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ---
-This is a personal project.
-While it works, it is not fully tested. Yet.
+This is a personal project. 
+FantasyBot is designed to enhance your fantasy football experience with a suite of powerful, engaging, and unique features
 
 
 ### Prerequisites
