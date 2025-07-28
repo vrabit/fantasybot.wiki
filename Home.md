@@ -139,4 +139,10 @@ While it works, it is not fully tested. Yet.
 ```bash
 uv run main.py
 ```
+Once running, interact with the bot in your Discord server to enable features:
+
+* `/set_news`: Designates a channel for Rotowire news updates.
+* `/set_transactions_channel`: Sets a channel for automatic fantasy league transaction posts.
+* `/set_slap_channel`: Activates slap challenges and assigns a channel for results (requires wagers to be enabled).
+* `/enable_wagers`: Enables the wager system and manages the token vault.
     
