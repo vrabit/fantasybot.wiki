@@ -9,7 +9,8 @@
 ![image](https://github.com/user-attachments/assets/4c449414-9ca5-46ec-9a99-e35ec6f2a2d4)
 
 
-### Bot: Enable `Message Content Intent`
+### Bot: Enable `Server Members Intent` and `Message Content Intent`
+<img width="1138" height="106" alt="image" src="https://github.com/user-attachments/assets/c74f497e-7b6a-4b05-b442-68738d0ddc8d" />
 
 ![image](https://github.com/user-attachments/assets/28e9a01a-8164-4d0b-bcf2-a98c3c304758)
 
